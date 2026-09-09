@@ -1,4 +1,5 @@
 using Dirico.Planner.Domain.Common;
+using Dirico.Planner.Domain.Exceptions;
 
 namespace Dirico.Planner.Domain.Users;
 
@@ -18,12 +19,12 @@ public class User : BaseEntity
     {
         if (string.IsNullOrWhiteSpace(username))
         {
-            throw new ArgumentException("Username is required.", nameof(username));
+            throw new BusinessRuleViolationException("Username is required.");
         }
 
         if (string.IsNullOrWhiteSpace(passwordHash))
         {
-            throw new ArgumentException("Password hash is required.", nameof(passwordHash));
+            throw new BusinessRuleViolationException("Password hash is required.");
         }
 
         return new User
@@ -35,7 +36,7 @@ public class User : BaseEntity
 
     public void AssignRole(Role role)
     {
-        ArgumentNullException.ThrowIfNull(role);
+        if (role is null) throw new BusinessRuleViolationException("Role is required.");
 
         if (_userRoles.Any(userRole => userRole.RoleId == role.Id))
         {
@@ -49,7 +50,7 @@ public class User : BaseEntity
     {
         if (string.IsNullOrWhiteSpace(passwordHash))
         {
-            throw new ArgumentException("Password hash is required.", nameof(passwordHash));
+            throw new BusinessRuleViolationException("Password hash is required.");
         }
 
         PasswordHash = passwordHash;

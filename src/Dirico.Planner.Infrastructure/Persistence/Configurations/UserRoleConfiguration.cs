@@ -11,5 +11,7 @@ public sealed class UserRoleConfiguration : IEntityTypeConfiguration<UserRole>
         builder.ToTable("UserRoles");
 
         builder.HasKey(userRole => new { userRole.UserId, userRole.RoleId });
+
+        builder.HasQueryFilter(userRole => !userRole.User.IsDeleted && !userRole.Role.IsDeleted);
     }
 }

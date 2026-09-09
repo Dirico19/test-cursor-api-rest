@@ -1,4 +1,5 @@
 using Dirico.Planner.Domain.Common;
+using Dirico.Planner.Domain.Exceptions;
 
 namespace Dirico.Planner.Domain.Users;
 
@@ -18,12 +19,12 @@ public class Role : BaseEntity
     {
         if (string.IsNullOrWhiteSpace(name))
         {
-            throw new ArgumentException("Role name is required.", nameof(name));
+            throw new BusinessRuleViolationException("Role name is required.");
         }
 
         if (string.IsNullOrWhiteSpace(code))
         {
-            throw new ArgumentException("Role code is required.", nameof(code));
+            throw new BusinessRuleViolationException("Role code is required.");
         }
 
         return new Role

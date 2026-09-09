@@ -26,5 +26,7 @@ public sealed class RefreshTokenConfiguration : IEntityTypeConfiguration<Refresh
             .WithMany()
             .HasForeignKey(refreshToken => refreshToken.UserId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.HasQueryFilter(refreshToken => !refreshToken.IsDeleted && !refreshToken.User.IsDeleted);
     }
 }

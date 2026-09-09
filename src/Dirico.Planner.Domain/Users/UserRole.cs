@@ -1,3 +1,5 @@
+using Dirico.Planner.Domain.Exceptions;
+
 namespace Dirico.Planner.Domain.Users;
 
 public class UserRole
@@ -13,8 +15,8 @@ public class UserRole
 
     public static UserRole Create(User user, Role role)
     {
-        ArgumentNullException.ThrowIfNull(user);
-        ArgumentNullException.ThrowIfNull(role);
+        if (user is null) throw new BusinessRuleViolationException("User is required for UserRole.");
+        if (role is null) throw new BusinessRuleViolationException("Role is required for UserRole.");
 
         return new UserRole
         {

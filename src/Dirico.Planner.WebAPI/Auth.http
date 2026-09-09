@@ -1,0 +1,49 @@
+### Login with valid credentials
+POST http://{{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "{{adminUsername}}",
+  "password": "{{adminPassword}}"
+}
+
+### Logout using refresh token
+POST http://{{host}}/api/auth/logout
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### Refresh access token (replace refreshToken with the rotated value)
+POST http://{{host}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### Invalid refresh
+POST http://{{host}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "invalid-refresh-token"
+}
+
+### Logout with invalid token
+POST http://{{host}}/api/auth/logout
+Content-Type: application/json
+
+{
+  "refreshToken": "invalid-token"
+}
+
+### Invalid login attempt
+POST http://{{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "wrong-user",
+  "password": "bad-password"
+}

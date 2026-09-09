@@ -1,0 +1,7 @@
+### Get current user
+GET http://{{host}}/api/users/me
+Authorization: Bearer {{accessToken}}
+
+### Get all users except current user
+GET http://{{host}}/api/users
+Authorization: Bearer {{accessToken}}

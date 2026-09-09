@@ -1,5 +1,5 @@
-using Dirico.Planner.Application.Abstractions.Messaging;
-using Dirico.Planner.Application.Exceptions;
+﻿using Dirico.Planner.Application.Abstractions.Messaging;
+using Dirico.Planner.Application.Results;
 using FluentValidation;
 using FluentValidation.Results;
 
@@ -37,7 +37,23 @@ public sealed class ValidationBehavior<TRequest, TResponse>(
                     group => group.Key,
                     group => group.Select(failure => failure.ErrorMessage).ToArray());
 
-            throw new ApplicationValidationException(errors);
+            if (typeof(IResult).IsAssignableFrom(typeof(TResponse)))
+            {
+                var resultGenericType = typeof(TResponse).GenericTypeArguments[0];
+                var failureMethod = typeof(Result)
+                    .GetMethod(nameof(Result.Failure))?
+                    .MakeGenericMethod(resultGenericType);
+
+                if (failureMethod is not null)
+                {
+                    return (TResponse)failureMethod.Invoke(
+                        null,
+                        new object[] { ResultCodes.Validation, "One or more validation errors occurred.", errors })!;
+                }
+            }
+
+            // If request/response types are not Result-based, this is unexpected in the current design.
+            throw new InvalidOperationException("Validation failed but request handler does not return a Result<T>.");
         }
 
         return await next();

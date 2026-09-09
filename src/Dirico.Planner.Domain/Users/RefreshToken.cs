@@ -1,4 +1,5 @@
 using Dirico.Planner.Domain.Common;
+using Dirico.Planner.Domain.Exceptions;
 
 namespace Dirico.Planner.Domain.Users;
 
@@ -20,17 +21,17 @@ public class RefreshToken : BaseEntity
     {
         if (userId == Guid.Empty)
         {
-            throw new ArgumentException("User id is required.", nameof(userId));
+            throw new BusinessRuleViolationException("User id is required.");
         }
 
         if (string.IsNullOrWhiteSpace(token))
         {
-            throw new ArgumentException("Token is required.", nameof(token));
+            throw new BusinessRuleViolationException("Token is required.");
         }
 
         if (expiresAt <= DateTime.UtcNow)
         {
-            throw new ArgumentException("Expiration must be in the future.", nameof(expiresAt));
+            throw new BusinessRuleViolationException("Expiration must be in the future.");
         }
 
         return new RefreshToken

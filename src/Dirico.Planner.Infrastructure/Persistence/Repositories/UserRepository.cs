@@ -36,4 +36,14 @@ public sealed class UserRepository(ApplicationDbContext dbContext) : IUserReposi
         dbContext.Users.Update(user);
         return Task.CompletedTask;
     }
+
+    public async Task<IReadOnlyList<User>> GetAllExceptAsync(Guid excludedUserId, CancellationToken cancellationToken = default)
+    {
+        return await dbContext.Users
+            .Include(user => user.UserRoles)
+            .ThenInclude(userRole => userRole.Role)
+            .Where(user => user.Id != excludedUserId)
+            .OrderBy(user => user.Username)
+            .ToListAsync(cancellationToken);
+    }
 }

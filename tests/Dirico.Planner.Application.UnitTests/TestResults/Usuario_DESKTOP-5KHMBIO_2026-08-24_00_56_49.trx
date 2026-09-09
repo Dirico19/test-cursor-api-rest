@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a470adaa-5951-4de2-ae0d-099d187ad163" name="Usuario@DESKTOP-5KHMBIO 2026-08-24 00:56:49" runUser="DESKTOP-5KHMBIO\Usuario" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-08-24T00:56:49.4159167-05:00" queuing="2026-08-24T00:56:49.4159170-05:00" start="2026-08-24T00:56:48.6905488-05:00" finish="2026-08-24T00:56:49.5281647-05:00" />
+  <TestSettings name="default" id="27af3b3d-9f3d-4fa5-858b-8be97eb387aa">
+    <Deployment runDeploymentRoot="Usuario_DESKTOP-5KHMBIO_2026-08-24_00_56_49" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="4faf9f12-48ca-4b48-a06f-898dcd59b588" testId="dbd3e702-7b21-2fd9-b16b-2b9c6480532d" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_AssignRole_ShouldAddRoleOnlyOnce" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0044613" startTime="2026-08-24T00:56:49.4875496-05:00" endTime="2026-08-24T00:56:49.4875497-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4faf9f12-48ca-4b48-a06f-898dcd59b588" />
+    <UnitTestResult executionId="146d577d-490b-473d-9682-26b6b5dc8703" testId="a1952ea7-9e0e-c732-2942-dd1f1ef22d00" testName="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldThrowNotFoundException_WhenTokenDoesNotExist" computerName="DESKTOP-5KHMBIO" duration="00:00:00.2893305" startTime="2026-08-24T00:56:49.3727927-05:00" endTime="2026-08-24T00:56:49.3727931-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="146d577d-490b-473d-9682-26b6b5dc8703" />
+    <UnitTestResult executionId="6488d3b9-a530-4bc9-85e6-92ada07ade38" testId="6b6585ae-27ca-d86a-e8a3-1d7748bf953a" testName="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests.Handle_ShouldThrowUnauthorizedException_WhenCredentialsAreInvalid" computerName="DESKTOP-5KHMBIO" duration="00:00:00.2915913" startTime="2026-08-24T00:56:49.3750422-05:00" endTime="2026-08-24T00:56:49.3750425-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6488d3b9-a530-4bc9-85e6-92ada07ade38" />
+    <UnitTestResult executionId="2020bebf-2d81-48c0-84eb-9ca3b72ceb88" testId="68e222da-869d-834e-a8b8-7c76292675a7" testName="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldCallNext_WhenRequestIsValid" computerName="DESKTOP-5KHMBIO" duration="00:00:00.2506493" startTime="2026-08-24T00:56:49.3340788-05:00" endTime="2026-08-24T00:56:49.3340790-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2020bebf-2d81-48c0-84eb-9ca3b72ceb88" />
+    <UnitTestResult executionId="ea2e57b3-0195-46f4-8bb1-675954a2055e" testId="3aa9c9ca-78ab-f47c-3322-40b1625dde06" testName="Dirico.Planner.Application.UnitTests.UnitTest1.Test1" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0017608" startTime="2026-08-24T00:56:49.0871434-05:00" endTime="2026-08-24T00:56:49.0871543-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea2e57b3-0195-46f4-8bb1-675954a2055e" />
+    <UnitTestResult executionId="68a3b5d1-95d0-424b-8acd-17768d8b9239" testId="e809c219-03f1-22b9-e578-f7a36812a6c4" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_Create_ShouldThrow_WhenUsernameIsEmpty" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0008304" startTime="2026-08-24T00:56:49.4901467-05:00" endTime="2026-08-24T00:56:49.4901468-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68a3b5d1-95d0-424b-8acd-17768d8b9239">
+      <Output>
+        <ErrorInfo>
+          <Message>Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Username is required.&#xD;
+   at Dirico.Planner.Domain.Users.User.Create(String username, String passwordHash) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\User.cs:line 22&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;User_Create_ShouldThrow_WhenUsernameIsEmpty&gt;b__0_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 11&#xD;
+   at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().</Message>
+          <StackTrace>   at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_Create_ShouldThrow_WhenUsernameIsEmpty() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 11&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2044d663-bfc3-4ccf-b795-6b626c5cfa85" testId="050a9f6b-52dd-7d34-3fef-87c3d09cd32a" testName="Dirico.Planner.Application.UnitTests.Handlers.GetUsersQueryHandlerTests.Handle_ShouldReturnAllUsersExceptCurrentUser" computerName="DESKTOP-5KHMBIO" duration="00:00:00.2901403" startTime="2026-08-24T00:56:49.3736238-05:00" endTime="2026-08-24T00:56:49.3736241-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2044d663-bfc3-4ccf-b795-6b626c5cfa85" />
+    <UnitTestResult executionId="892d446a-b355-41e6-ad39-c8fc28951aba" testId="075af90b-ba55-25f1-267a-8a85fa00f556" testName="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests.Handle_ShouldReturnTokens_WhenCredentialsAreValid" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0102282" startTime="2026-08-24T00:56:49.3962146-05:00" endTime="2026-08-24T00:56:49.3962146-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="892d446a-b355-41e6-ad39-c8fc28951aba" />
+    <UnitTestResult executionId="d65542c8-6d46-4948-9676-fc9d87980da4" testId="fb2710bd-d741-05f8-a464-cb89ac1d2cc4" testName="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldReturnFailureResult_WhenRequestResultIsInvalid" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0053158" startTime="2026-08-24T00:56:49.4884062-05:00" endTime="2026-08-24T00:56:49.4884063-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d65542c8-6d46-4948-9676-fc9d87980da4" />
+    <UnitTestResult executionId="dd8c3099-4141-4935-a664-773e5d318ec8" testId="43671363-897a-fb30-f172-13663bf28d57" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast" computerName="DESKTOP-5KHMBIO" duration="00:00:00.2462817" startTime="2026-08-24T00:56:49.4863433-05:00" endTime="2026-08-24T00:56:49.4863436-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd8c3099-4141-4935-a664-773e5d318ec8">
+      <Output>
+        <ErrorInfo>
+          <Message>Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Expiration must be in the future.&#xD;
+   at Dirico.Planner.Domain.Users.RefreshToken.Create(Guid userId, String token, DateTime expiresAt) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\RefreshToken.cs:line 34&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast&gt;b__3_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 38&#xD;
+   at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().</Message>
+          <StackTrace>   at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 38&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="222af0f3-bdef-4705-84d8-267235ddd456" testId="1c17fb95-ff12-5c3e-0d63-27beb2351ecd" testName="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid" computerName="DESKTOP-5KHMBIO" duration="00:00:00.1482037" startTime="2026-08-24T00:56:49.4869316-05:00" endTime="2026-08-24T00:56:49.4869318-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="222af0f3-bdef-4705-84d8-267235ddd456">
+      <Output>
+        <ErrorInfo>
+          <Message>Expected a &lt;Dirico.Planner.Application.Exceptions.ApplicationValidationException&gt; to be thrown, but found &lt;System.InvalidOperationException&gt;:&#xD;
+System.InvalidOperationException: Validation failed but request handler does not return a Result&lt;T&gt;.&#xD;
+   at Dirico.Planner.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Application\Behaviors\ValidationBehavior.cs:line 56&#xD;
+   at FluentAssertions.Specialized.AsyncFunctionAssertions`2.InvokeWithInterceptionAsync(Func`1 action).</Message>
+          <StackTrace>   at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+   at FluentAssertions.Specialized.AsyncFunctionAssertions`2.ThrowAsync[TException](String because, Object[] becauseArgs)&#xD;
+   at FluentAssertions.ExceptionAssertionsExtensions.Where[TException](Task`1 task, Expression`1 exceptionExpression, String because, Object[] becauseArgs)&#xD;
+   at Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Behaviors\ValidationBehaviorTests.cs:line 49&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="64b918e6-0385-422c-8b05-ca8c522b42a7" testId="d3c13af1-d9cc-b7d2-9f49-41d5b8fdcef8" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_IsActive_ShouldBeTrue_WhenNotExpiredAndNotRevoked" computerName="DESKTOP-5KHMBIO" duration="00:00:00.1519731" startTime="2026-08-24T00:56:49.2354613-05:00" endTime="2026-08-24T00:56:49.2354614-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="64b918e6-0385-422c-8b05-ca8c522b42a7" />
+    <UnitTestResult executionId="9a5b4614-d9b7-4bee-be04-90f5ab62bc9d" testId="c59c7423-d5eb-0eab-7952-eb1ee470ed83" testName="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldRevokeRefreshToken_WhenTokenIsActive" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0086380" startTime="2026-08-24T00:56:49.3960628-05:00" endTime="2026-08-24T00:56:49.3960628-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a5b4614-d9b7-4bee-be04-90f5ab62bc9d" />
+    <UnitTestResult executionId="13c3ed76-7cf4-403d-8705-278cbd1cd068" testId="46609f55-78f8-9fd5-6114-65a81de0a85e" testName="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldThrowUnauthorizedException_WhenTokenIsInactive" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0009281" startTime="2026-08-24T00:56:49.3961942-05:00" endTime="2026-08-24T00:56:49.3961942-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="13c3ed76-7cf4-403d-8705-278cbd1cd068" />
+    <UnitTestResult executionId="6bddc522-c65b-4ddb-8b2f-27e80d5fbe96" testId="5311ecab-fd6b-f440-7e47-397e78f0b4ae" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Revoke_ShouldMarkTokenAsRevoked" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0004216" startTime="2026-08-24T00:56:49.4911691-05:00" endTime="2026-08-24T00:56:49.4911691-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6bddc522-c65b-4ddb-8b2f-27e80d5fbe96" />
+    <UnitTestResult executionId="010625ef-cbea-4185-9401-a5ac8bbca1f1" testId="80d9835d-8e04-331b-069f-600462d4b2f6" testName="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.Role_Create_ShouldThrow_WhenCodeIsEmpty" computerName="DESKTOP-5KHMBIO" duration="00:00:00.0011508" startTime="2026-08-24T00:56:49.4892842-05:00" endTime="2026-08-24T00:56:49.4892843-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="010625ef-cbea-4185-9401-a5ac8bbca1f1">
+      <Output>
+        <ErrorInfo>
+          <Message>Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Role code is required.&#xD;
+   at Dirico.Planner.Domain.Users.Role.Create(String name, String code) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\Role.cs:line 27&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;Role_Create_ShouldThrow_WhenCodeIsEmpty&gt;b__1_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 18&#xD;
+   at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().</Message>
+          <StackTrace>   at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+   at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+   at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.Role_Create_ShouldThrow_WhenCodeIsEmpty() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 18&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_AssignRole_ShouldAddRoleOnlyOnce" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="dbd3e702-7b21-2fd9-b16b-2b9c6480532d">
+      <Execution id="4faf9f12-48ca-4b48-a06f-898dcd59b588" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="User_AssignRole_ShouldAddRoleOnlyOnce" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.GetUsersQueryHandlerTests.Handle_ShouldReturnAllUsersExceptCurrentUser" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="050a9f6b-52dd-7d34-3fef-87c3d09cd32a">
+      <Execution id="2044d663-bfc3-4ccf-b795-6b626c5cfa85" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.GetUsersQueryHandlerTests" name="Handle_ShouldReturnAllUsersExceptCurrentUser" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Revoke_ShouldMarkTokenAsRevoked" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="5311ecab-fd6b-f440-7e47-397e78f0b4ae">
+      <Execution id="6bddc522-c65b-4ddb-8b2f-27e80d5fbe96" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="RefreshToken_Revoke_ShouldMarkTokenAsRevoked" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldRevokeRefreshToken_WhenTokenIsActive" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="c59c7423-d5eb-0eab-7952-eb1ee470ed83">
+      <Execution id="9a5b4614-d9b7-4bee-be04-90f5ab62bc9d" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests" name="Handle_ShouldRevokeRefreshToken_WhenTokenIsActive" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldThrowUnauthorizedException_WhenTokenIsInactive" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="46609f55-78f8-9fd5-6114-65a81de0a85e">
+      <Execution id="13c3ed76-7cf4-403d-8705-278cbd1cd068" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests" name="Handle_ShouldThrowUnauthorizedException_WhenTokenIsInactive" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldReturnFailureResult_WhenRequestResultIsInvalid" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="fb2710bd-d741-05f8-a464-cb89ac1d2cc4">
+      <Execution id="d65542c8-6d46-4948-9676-fc9d87980da4" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests" name="Handle_ShouldReturnFailureResult_WhenRequestResultIsInvalid" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests.Handle_ShouldReturnTokens_WhenCredentialsAreValid" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="075af90b-ba55-25f1-267a-8a85fa00f556">
+      <Execution id="892d446a-b355-41e6-ad39-c8fc28951aba" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests" name="Handle_ShouldReturnTokens_WhenCredentialsAreValid" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.UnitTest1.Test1" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="3aa9c9ca-78ab-f47c-3322-40b1625dde06">
+      <Execution id="ea2e57b3-0195-46f4-8bb1-675954a2055e" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.UnitTest1" name="Test1" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests.Handle_ShouldThrowNotFoundException_WhenTokenDoesNotExist" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="a1952ea7-9e0e-c732-2942-dd1f1ef22d00">
+      <Execution id="146d577d-490b-473d-9682-26b6b5dc8703" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.LogoutCommandHandlerTests" name="Handle_ShouldThrowNotFoundException_WhenTokenDoesNotExist" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="1c17fb95-ff12-5c3e-0d63-27beb2351ecd">
+      <Execution id="222af0f3-bdef-4705-84d8-267235ddd456" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests" name="Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="43671363-897a-fb30-f172-13663bf28d57">
+      <Execution id="dd8c3099-4141-4935-a664-773e5d318ec8" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_Create_ShouldThrow_WhenUsernameIsEmpty" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="e809c219-03f1-22b9-e578-f7a36812a6c4">
+      <Execution id="68a3b5d1-95d0-424b-8acd-17768d8b9239" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="User_Create_ShouldThrow_WhenUsernameIsEmpty" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests.Handle_ShouldThrowUnauthorizedException_WhenCredentialsAreInvalid" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="6b6585ae-27ca-d86a-e8a3-1d7748bf953a">
+      <Execution id="6488d3b9-a530-4bc9-85e6-92ada07ade38" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Handlers.LoginCommandHandlerTests" name="Handle_ShouldThrowUnauthorizedException_WhenCredentialsAreInvalid" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.Role_Create_ShouldThrow_WhenCodeIsEmpty" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="80d9835d-8e04-331b-069f-600462d4b2f6">
+      <Execution id="010625ef-cbea-4185-9401-a5ac8bbca1f1" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="Role_Create_ShouldThrow_WhenCodeIsEmpty" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_IsActive_ShouldBeTrue_WhenNotExpiredAndNotRevoked" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="d3c13af1-d9cc-b7d2-9f49-41d5b8fdcef8">
+      <Execution id="64b918e6-0385-422c-8b05-ca8c522b42a7" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests" name="RefreshToken_IsActive_ShouldBeTrue_WhenNotExpiredAndNotRevoked" />
+    </UnitTest>
+    <UnitTest name="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldCallNext_WhenRequestIsValid" storage="c:\dirico\personal_repositories\test-cursor-api-rest\tests\dirico.planner.application.unittests\bin\debug\net9.0\dirico.planner.application.unittests.dll" id="68e222da-869d-834e-a8b8-7c76292675a7">
+      <Execution id="2020bebf-2d81-48c0-84eb-9ca3b72ceb88" />
+      <TestMethod codeBase="C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\bin\Debug\net9.0\Dirico.Planner.Application.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests" name="Handle_ShouldCallNext_WhenRequestIsValid" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="dbd3e702-7b21-2fd9-b16b-2b9c6480532d" executionId="4faf9f12-48ca-4b48-a06f-898dcd59b588" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1952ea7-9e0e-c732-2942-dd1f1ef22d00" executionId="146d577d-490b-473d-9682-26b6b5dc8703" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6b6585ae-27ca-d86a-e8a3-1d7748bf953a" executionId="6488d3b9-a530-4bc9-85e6-92ada07ade38" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68e222da-869d-834e-a8b8-7c76292675a7" executionId="2020bebf-2d81-48c0-84eb-9ca3b72ceb88" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3aa9c9ca-78ab-f47c-3322-40b1625dde06" executionId="ea2e57b3-0195-46f4-8bb1-675954a2055e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e809c219-03f1-22b9-e578-f7a36812a6c4" executionId="68a3b5d1-95d0-424b-8acd-17768d8b9239" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="050a9f6b-52dd-7d34-3fef-87c3d09cd32a" executionId="2044d663-bfc3-4ccf-b795-6b626c5cfa85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="075af90b-ba55-25f1-267a-8a85fa00f556" executionId="892d446a-b355-41e6-ad39-c8fc28951aba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb2710bd-d741-05f8-a464-cb89ac1d2cc4" executionId="d65542c8-6d46-4948-9676-fc9d87980da4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="43671363-897a-fb30-f172-13663bf28d57" executionId="dd8c3099-4141-4935-a664-773e5d318ec8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1c17fb95-ff12-5c3e-0d63-27beb2351ecd" executionId="222af0f3-bdef-4705-84d8-267235ddd456" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d3c13af1-d9cc-b7d2-9f49-41d5b8fdcef8" executionId="64b918e6-0385-422c-8b05-ca8c522b42a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c59c7423-d5eb-0eab-7952-eb1ee470ed83" executionId="9a5b4614-d9b7-4bee-be04-90f5ab62bc9d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46609f55-78f8-9fd5-6114-65a81de0a85e" executionId="13c3ed76-7cf4-403d-8705-278cbd1cd068" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5311ecab-fd6b-f440-7e47-397e78f0b4ae" executionId="6bddc522-c65b-4ddb-8b2f-27e80d5fbe96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80d9835d-8e04-331b-069f-600462d4b2f6" executionId="010625ef-cbea-4185-9401-a5ac8bbca1f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados sin formato de lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos los resultados cargados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="16" executed="16" passed="12" failed="4" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.9)&#xD;
+[xUnit.net 00:00:00.05]   Discovering: Dirico.Planner.Application.UnitTests&#xD;
+[xUnit.net 00:00:00.07]   Discovered:  Dirico.Planner.Application.UnitTests&#xD;
+[xUnit.net 00:00:00.07]   Starting:    Dirico.Planner.Application.UnitTests&#xD;
+     Warning:&#xD;
+     The component "Fluent Assertions" is governed by the rules defined in the Xceed License Agreement and&#xD;
+     the Xceed Fluent Assertions Community License. You may use Fluent Assertions free of charge for&#xD;
+     non-commercial use only. An active subscription is required to use Fluent Assertions for commercial use.&#xD;
+     Please contact Xceed Sales mailto:sales@xceed.com to acquire a subscription at a very low cost.&#xD;
+     A paid commercial license supports the development and continued increasing support of&#xD;
+     Fluent Assertions users under both commercial and community licenses. Help us&#xD;
+     keep Fluent Assertions at the forefront of unit testing.&#xD;
+     For more information, visit https://xceed.com/products/unit-testing/fluent-assertions/&#xD;
+[xUnit.net 00:00:00.50]       Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+[xUnit.net 00:00:00.50]       Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Expiration must be in the future.&#xD;
+[xUnit.net 00:00:00.50]          at Dirico.Planner.Domain.Users.RefreshToken.Create(Guid userId, String token, DateTime expiresAt) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\RefreshToken.cs:line 34&#xD;
+[xUnit.net 00:00:00.50]          at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast&gt;b__3_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 38&#xD;
+[xUnit.net 00:00:00.50]          at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+[xUnit.net 00:00:00.50]          at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().&#xD;
+[xUnit.net 00:00:00.50]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.50]         C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs(38,0): at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast()&#xD;
+[xUnit.net 00:00:00.50]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.50]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.50]       Expected a &lt;Dirico.Planner.Application.Exceptions.ApplicationValidationException&gt; to be thrown, but found &lt;System.InvalidOperationException&gt;:&#xD;
+[xUnit.net 00:00:00.50]       System.InvalidOperationException: Validation failed but request handler does not return a Result&lt;T&gt;.&#xD;
+[xUnit.net 00:00:00.50]          at Dirico.Planner.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Application\Behaviors\ValidationBehavior.cs:line 56&#xD;
+[xUnit.net 00:00:00.50]          at FluentAssertions.Specialized.AsyncFunctionAssertions`2.InvokeWithInterceptionAsync(Func`1 action).&#xD;
+[xUnit.net 00:00:00.50]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.Specialized.AsyncFunctionAssertions`2.ThrowAsync[TException](String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.50]            at FluentAssertions.ExceptionAssertionsExtensions.Where[TException](Task`1 task, Expression`1 exceptionExpression, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.50]         C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Behaviors\ValidationBehaviorTests.cs(49,0): at Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid()&#xD;
+[xUnit.net 00:00:00.50]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.51]       Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+[xUnit.net 00:00:00.51]       Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Role code is required.&#xD;
+[xUnit.net 00:00:00.51]          at Dirico.Planner.Domain.Users.Role.Create(String name, String code) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\Role.cs:line 27&#xD;
+[xUnit.net 00:00:00.51]          at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;Role_Create_ShouldThrow_WhenCodeIsEmpty&gt;b__1_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 18&#xD;
+[xUnit.net 00:00:00.51]          at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+[xUnit.net 00:00:00.51]          at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().&#xD;
+[xUnit.net 00:00:00.51]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.51]         C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs(18,0): at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.Role_Create_ShouldThrow_WhenCodeIsEmpty()&#xD;
+[xUnit.net 00:00:00.51]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.51]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.51]       Expected a &lt;System.ArgumentException&gt; to be thrown, but found &lt;Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException&gt;:&#xD;
+[xUnit.net 00:00:00.51]       Dirico.Planner.Domain.Exceptions.BusinessRuleViolationException: Username is required.&#xD;
+[xUnit.net 00:00:00.51]          at Dirico.Planner.Domain.Users.User.Create(String username, String passwordHash) in C:\Dirico\personal_repositories\test-cursor-api-rest\src\Dirico.Planner.Domain\Users\User.cs:line 22&#xD;
+[xUnit.net 00:00:00.51]          at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.&lt;&gt;c.&lt;User_Create_ShouldThrow_WhenUsernameIsEmpty&gt;b__0_0() in C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs:line 11&#xD;
+[xUnit.net 00:00:00.51]          at FluentAssertions.Specialized.FunctionAssertions`1.InvokeSubject()&#xD;
+[xUnit.net 00:00:00.51]          at FluentAssertions.Specialized.DelegateAssertions`2.InvokeSubjectWithInterception().&#xD;
+[xUnit.net 00:00:00.51]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.&lt;&gt;c__DisplayClass8_0`1.&lt;ThrowInternal&gt;b__0(AssertionChain chain)&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertionsBase`2.ThrowInternal[TException](Exception exception, String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.51]            at FluentAssertions.Specialized.DelegateAssertions`2.Throw[TException](String because, Object[] becauseArgs)&#xD;
+[xUnit.net 00:00:00.51]         C:\Dirico\personal_repositories\test-cursor-api-rest\tests\Dirico.Planner.Application.UnitTests\Domain\DomainEntityTests.cs(11,0): at Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_Create_ShouldThrow_WhenUsernameIsEmpty()&#xD;
+[xUnit.net 00:00:00.51]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.51]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.51]   Finished:    Dirico.Planner.Application.UnitTests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="DESKTOP-5KHMBIO" outcome="Error" timestamp="2026-08-24T00:56:49.4850651-05:00">
+        <Text>[xUnit.net 00:00:00.50]     Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.RefreshToken_Create_ShouldThrow_WhenExpiresAtIsInPast [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-5KHMBIO" outcome="Error" timestamp="2026-08-24T00:56:49.4866392-05:00">
+        <Text>[xUnit.net 00:00:00.50]     Dirico.Planner.Application.UnitTests.Behaviors.ValidationBehaviorTests.Handle_ShouldThrowApplicationValidationException_WhenRequestIsInvalid [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-5KHMBIO" outcome="Error" timestamp="2026-08-24T00:56:49.4890710-05:00">
+        <Text>[xUnit.net 00:00:00.51]     Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.Role_Create_ShouldThrow_WhenCodeIsEmpty [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-5KHMBIO" outcome="Error" timestamp="2026-08-24T00:56:49.4900262-05:00">
+        <Text>[xUnit.net 00:00:00.51]     Dirico.Planner.Application.UnitTests.Domain.DomainEntityTests.User_Create_ShouldThrow_WhenUsernameIsEmpty [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
